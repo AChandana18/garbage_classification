@@ -1,0 +1,7 @@
+tensorflow
+opencv-python
+seaborn 
+numpy
+matplotlib
+streamlit
+keras

@@ -1,0 +1,14 @@
+myenv/
+*.pyc
+__pycache__/
+*.pyd
+*.pdb
+*.dll
+*.so
+*.log
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.egg-info/
+.DS_Store
